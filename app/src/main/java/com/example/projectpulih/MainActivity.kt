@@ -43,7 +43,6 @@ class MainActivity : AppCompatActivity() {
         setupMoodSelector()
         setupSelfCareListView()
         setupChipGroup()
-        setupGridLayoutMenu()
         setupBentoActions()
         setupToolbarActions()
         setupBottomNav()
@@ -136,31 +135,6 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    /**
-     * Implementasi Komponen: GridLayout 6 Menu (Pertemuan 9)
-     */
-    private fun setupGridLayoutMenu() {
-        val gridButtons = listOf(
-            binding.btnQuickMeditasi,
-            binding.btnQuickNapas,
-            binding.btnQuickRefleksi,
-            binding.btnQuickRelaksasi,
-            binding.btnQuickMusik,
-            binding.btnQuickKonseling
-        )
-
-        gridButtons.forEach { btn ->
-            btn.setOnClickListener {
-                when (btn.id) {
-                    R.id.btnQuickNapas -> showBreathing478Dialog()
-                    R.id.btnQuickMeditasi -> Toast.makeText(this, "Membuka sesi Meditasi Hening 5 menit", Toast.LENGTH_SHORT).show()
-                    R.id.btnQuickMusik -> Toast.makeText(this, "Memutar audio relaksasi alam", Toast.LENGTH_SHORT).show()
-                    else -> Toast.makeText(this, "Menu dipilih: ${btn.text}", Toast.LENGTH_SHORT).show()
-                }
-            }
-        }
-    }
-
     private fun setupBentoActions() {
         // Tombol Latihan Napas 4-7-8
         binding.btnStartBreathing.setOnClickListener {
@@ -195,17 +169,12 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun setupToolbarActions() {
-        // Tombol Tutorial Screen (ViewPager2 & DotsIndicator)
-        binding.btnInfoTutorial.setOnClickListener {
-            startActivity(Intent(this, TutorialMessageActivity::class.java))
-        }
-
         // Tombol notifikasi
         binding.btnNotification.setOnClickListener {
             showNotificationDialog()
         }
 
-        // Klik Avatar -> opsi Profil, Latihan Modul 9, & Logout
+        // Klik Avatar -> opsi Profil & Logout
         binding.btnProfileAvatar.setOnClickListener {
             showUserOptionsDialog()
         }
@@ -226,10 +195,10 @@ class MainActivity : AppCompatActivity() {
     private fun showUserOptionsDialog() {
         val options = arrayOf(
             "Lihat Profil (Nabil)",
+            "Buka Jurnal Online (Supabase REST API)",
+            "Buka Panduan Online (Supabase REST API)",
+            "Buka Catatan Room Database (Pertemuan 12)",
             "Buka Riwayat Jurnal (TabLayout & RecyclerView)",
-            "Buka Praktikum Pertemuan 10 (TenthActivity)",
-            "Buka Form & Menu Praktikum (NinthActivity)",
-            "Buka Tutorial Screen (ViewPager2)",
             "Pengaturan Akun",
             "Keluar (Logout)"
         )
@@ -238,10 +207,10 @@ class MainActivity : AppCompatActivity() {
             .setItems(options) { _, which ->
                 when (which) {
                     0 -> Toast.makeText(this, "Membuka Profil Nabil", Toast.LENGTH_SHORT).show()
-                    1 -> startActivity(Intent(this, JournalActivity::class.java))
-                    2 -> startActivity(Intent(this, TenthActivity::class.java))
-                    3 -> startActivity(Intent(this, NinthActivity::class.java))
-                    4 -> startActivity(Intent(this, TutorialMessageActivity::class.java))
+                    1 -> startActivity(Intent(this, com.example.projectpulih.JurnalOnline.JurnalOnlineActivity::class.java))
+                    2 -> startActivity(Intent(this, com.example.projectpulih.PanduanOnline.PanduanOnlineActivity::class.java))
+                    3 -> startActivity(Intent(this, com.example.projectpulih.Note.NoteActivity::class.java))
+                    4 -> startActivity(Intent(this, JournalActivity::class.java))
                     5 -> Toast.makeText(this, "Membuka Pengaturan", Toast.LENGTH_SHORT).show()
                     6 -> performLogout()
                 }
@@ -286,8 +255,8 @@ class MainActivity : AppCompatActivity() {
                     // Buka Layar Riwayat Jurnal (TabLayout & RecyclerView - Pertemuan 10)
                     startActivity(Intent(this@MainActivity, JournalActivity::class.java))
                 } else if (text.text == getString(R.string.nav_panduan)) {
-                    // Buka Tutorial Screen (ViewPager2 & DotsIndicator)
-                    startActivity(Intent(this@MainActivity, TutorialMessageActivity::class.java))
+                    // Buka Panduan Online (Supabase REST API - Pertemuan 13)
+                    startActivity(Intent(this@MainActivity, com.example.projectpulih.PanduanOnline.PanduanOnlineActivity::class.java))
                 } else {
                     Toast.makeText(this@MainActivity, "Menu: ${text.text}", Toast.LENGTH_SHORT).show()
                 }
@@ -295,7 +264,7 @@ class MainActivity : AppCompatActivity() {
         }
 
         binding.btnNavTambah.setOnClickListener {
-            Toast.makeText(this, "Tambah entri jurnal atau refleksi baru", Toast.LENGTH_SHORT).show()
+            startActivity(Intent(this, com.example.projectpulih.JurnalOnline.JurnalOnlineFormActivity::class.java))
         }
     }
 }

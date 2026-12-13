@@ -42,21 +42,6 @@
             android:windowSoftInputMode="adjustResize"
             tools:ignore="LockedOrientationActivity" />
 
-        <!-- Halaman Praktikum Pertemuan 9 -->
-        <activity
-            android:name=".NinthActivity"
-            android:exported="false"
-            android:screenOrientation="portrait"
-            android:windowSoftInputMode="adjustResize"
-            tools:ignore="LockedOrientationActivity" />
-
-        <!-- Tutorial Screen (ViewPager2 & DotsIndicator) -->
-        <activity
-            android:name=".TutorialMessageActivity"
-            android:exported="false"
-            android:screenOrientation="portrait"
-            tools:ignore="LockedOrientationActivity" />
-
         <!-- Layar Riwayat Jurnal (Pertemuan 10: TabLayout & RecyclerView) -->
         <activity
             android:name=".JournalActivity"
@@ -65,9 +50,45 @@
             android:windowSoftInputMode="adjustResize"
             tools:ignore="LockedOrientationActivity" />
 
-        <!-- Halaman Praktikum Pertemuan 10 -->
+        <!-- Fitur Room Database (Pertemuan 12) -->
         <activity
-            android:name=".TenthActivity"
+            android:name=".Note.NoteActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity
+            android:name=".Note.NoteFormActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize"
+            tools:ignore="LockedOrientationActivity" />
+
+        <!-- Fitur REST API Supabase & Retrofit (Pertemuan 13) -->
+        <activity
+            android:name=".JurnalOnline.JurnalOnlineActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity
+            android:name=".JurnalOnline.JurnalOnlineFormActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity
+            android:name=".PanduanOnline.PanduanOnlineActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity
+            android:name=".PanduanOnline.PanduanOnlineFormActivity"
             android:exported="false"
             android:screenOrientation="portrait"
             android:windowSoftInputMode="adjustResize"

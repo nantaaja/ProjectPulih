@@ -206,11 +206,12 @@
                 </FrameLayout>
 
                 <TextView
+                    android:id="@+id/tvStatTotal"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="6dp"
                     android:fontFamily="@font/font_jakarta_sans"
-                    android:text="12"
+                    android:text="0"
                     android:textColor="@color/dark_slate"
                     android:textSize="18sp"
                     android:textStyle="bold" />
@@ -310,6 +311,7 @@
                 </FrameLayout>
 
                 <TextView
+                    android:id="@+id/tvStatMood"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="6dp"
@@ -449,8 +451,8 @@
     <!-- BOTTOM NAVIGATION (Preserved with Jurnal active!) -->
     <com.google.android.material.card.MaterialCardView
         android:id="@+id/bottomNavCard"
-        android:layout_width="match_parent"
-        android:layout_height="68dp"
+        android:layout_width="0dp"
+        android:layout_height="70dp"
         app:cardBackgroundColor="@color/pure_white"
         app:cardCornerRadius="0dp"
         app:cardElevation="8dp"
@@ -465,7 +467,8 @@
             android:layout_height="match_parent"
             android:baselineAligned="false"
             android:gravity="center_vertical"
-            android:orientation="horizontal">
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp">
 
             <!-- Nav: Beranda -->
             <LinearLayout
@@ -483,7 +486,7 @@
                     android:layout_width="22dp"
                     android:layout_height="22dp"
                     android:contentDescription="@string/nav_beranda"
-                    android:src="@drawable/ic_nav_beranda"
+                    android:src="@drawable/ic_leaf"
                     app:tint="@color/dark_slate_secondary" />
 
                 <TextView
@@ -494,7 +497,8 @@
                     android:fontFamily="@font/font_jakarta_sans"
                     android:text="@string/nav_beranda"
                     android:textColor="@color/dark_slate_secondary"
-                    android:textSize="10sp" />
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
             </LinearLayout>
 
             <!-- Nav: Jurnal (ACTIVE) -->
@@ -524,36 +528,47 @@
                     android:fontFamily="@font/font_jakarta_sans"
                     android:text="@string/nav_jurnal"
                     android:textColor="@color/forest_sage"
-                    android:textSize="10sp"
+                    android:textSize="11sp"
                     android:textStyle="bold" />
             </LinearLayout>
 
             <!-- Nav: Tambah (+) -->
-            <FrameLayout
+            <LinearLayout
                 android:id="@+id/btnNavTambah"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:clickable="true"
-                android:focusable="true">
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="vertical">
 
-                <com.google.android.material.card.MaterialCardView
-                    android:layout_width="44dp"
-                    android:layout_height="44dp"
-                    android:layout_gravity="center"
-                    app:cardBackgroundColor="@color/forest_sage"
-                    app:cardCornerRadius="22dp"
-                    app:cardElevation="0dp"
-                    app:strokeWidth="0dp">
+                <FrameLayout
+                    android:layout_width="38dp"
+                    android:layout_height="38dp"
+                    android:background="@drawable/bg_circle_icon_sage"
+                    android:backgroundTint="@color/forest_sage">
 
                     <ImageView
                         android:layout_width="20dp"
                         android:layout_height="20dp"
                         android:layout_gravity="center"
                         android:contentDescription="@string/nav_tambah"
-                        android:src="@drawable/ic_nav_tambah" />
-                </com.google.android.material.card.MaterialCardView>
-            </FrameLayout>
+                        android:src="@drawable/ic_nav_tambah"
+                        app:tint="@color/pure_white" />
+                </FrameLayout>
+
+                <TextView
+                    android:id="@+id/txtNavTambah"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:fontFamily="@font/font_jakarta_sans"
+                    android:text="@string/nav_tambah"
+                    android:textColor="@color/forest_sage_dark"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
 
             <!-- Nav: Panduan -->
             <LinearLayout
@@ -582,7 +597,8 @@
                     android:fontFamily="@font/font_jakarta_sans"
                     android:text="@string/nav_panduan"
                     android:textColor="@color/dark_slate_secondary"
-                    android:textSize="10sp" />
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
             </LinearLayout>
 
         </LinearLayout>

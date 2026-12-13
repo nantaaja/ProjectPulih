@@ -11,7 +11,7 @@ import com.example.projectpulih.databinding.ItemJournalBinding
  * Adapter RecyclerView untuk Riwayat Jurnal (Sesuai Pola Modul Pertemuan 10)
  */
 class JournalAdapter(
-    private val journalList: List<JournalModel>,
+    private val journalList: MutableList<JournalModel>,
     private val onItemClick: (JournalModel) -> Unit
 ) : RecyclerView.Adapter<JournalAdapter.JournalViewHolder>() {
 
@@ -77,4 +77,10 @@ class JournalAdapter(
     }
 
     override fun getItemCount(): Int = journalList.size
+
+    fun updateData(newList: List<JournalModel>) {
+        journalList.clear()
+        journalList.addAll(newList)
+        notifyDataSetChanged()
+    }
 }

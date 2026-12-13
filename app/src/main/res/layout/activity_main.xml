@@ -88,28 +88,6 @@
                 app:layout_constraintStart_toEndOf="@+id/cardToolbarLogo"
                 app:layout_constraintTop_toBottomOf="@+id/txtToolbarTag" />
 
-            <!-- Tombol Tutorial Screen (ID: btnInfoTutorial) -->
-            <FrameLayout
-                android:id="@+id/btnInfoTutorial"
-                android:layout_width="42dp"
-                android:layout_height="42dp"
-                android:layout_marginEnd="6dp"
-                android:background="?attr/selectableItemBackgroundBorderless"
-                android:clickable="true"
-                android:focusable="true"
-                app:layout_constraintBottom_toBottomOf="parent"
-                app:layout_constraintEnd_toStartOf="@+id/btnNotification"
-                app:layout_constraintTop_toTopOf="parent">
-
-                <ImageView
-                    android:layout_width="22dp"
-                    android:layout_height="22dp"
-                    android:layout_gravity="center"
-                    android:contentDescription="Tutorial Screen"
-                    android:src="@drawable/ic_info"
-                    app:tint="@color/pure_white" />
-            </FrameLayout>
-
             <!-- Tombol Notifikasi (ID: btnNotification) -->
             <FrameLayout
                 android:id="@+id/btnNotification"
@@ -887,197 +865,6 @@
 
                 </androidx.constraintlayout.widget.ConstraintLayout>
 
-                <!-- CARD: Menu Cepat Relaksasi -->
-                <com.google.android.material.card.MaterialCardView
-                    android:id="@+id/cardGridMenu"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="16dp"
-                    app:cardBackgroundColor="@color/pure_white"
-                    app:cardCornerRadius="20dp"
-                    app:cardElevation="0dp"
-                    app:strokeColor="@color/border_soft"
-                    app:strokeWidth="1dp"
-                    app:layout_constraintEnd_toEndOf="parent"
-                    app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toBottomOf="@+id/layoutBento">
-
-                    <androidx.constraintlayout.widget.ConstraintLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:padding="16dp">
-
-                        <TextView
-                            android:id="@+id/txtGridMenuTitle"
-                            android:layout_width="0dp"
-                            android:layout_height="wrap_content"
-                            android:fontFamily="@font/font_jakarta_sans"
-                            android:text="Fitur Relaksasi Cepat"
-                            android:textColor="@color/dark_slate"
-                            android:textSize="15sp"
-                            android:textStyle="bold"
-                            app:layout_constraintEnd_toEndOf="parent"
-                            app:layout_constraintStart_toStartOf="parent"
-                            app:layout_constraintTop_toTopOf="parent" />
-
-                        <!-- GridLayout 6 tombol dalam 3 kolom -->
-                        <androidx.gridlayout.widget.GridLayout
-                            android:id="@+id/gridMenuHome"
-                            android:layout_width="0dp"
-                            android:layout_height="wrap_content"
-                            android:layout_marginTop="10dp"
-                            app:alignmentMode="alignMargins"
-                            app:columnCount="3"
-                            app:rowCount="2"
-                            app:useDefaultMargins="true"
-                            app:layout_constraintBottom_toBottomOf="parent"
-                            app:layout_constraintEnd_toEndOf="parent"
-                            app:layout_constraintStart_toStartOf="parent"
-                            app:layout_constraintTop_toBottomOf="@+id/txtGridMenuTitle">
-
-                            <!-- Baris 1 -->
-                            <com.google.android.material.button.MaterialButton
-                                android:id="@+id/btnQuickMeditasi"
-                                style="@style/Widget.Material3.Button.TonalButton"
-                                android:layout_width="0dp"
-                                android:layout_height="wrap_content"
-                                android:fontFamily="@font/font_jakarta_sans"
-                                android:insetTop="0dp"
-                                android:insetBottom="0dp"
-                                android:minWidth="0dp"
-                                android:minHeight="42dp"
-                                android:paddingHorizontal="4dp"
-                                android:paddingVertical="8dp"
-                                android:text="Meditasi"
-                                android:textColor="@color/forest_sage_dark"
-                                android:textSize="11sp"
-                                android:textStyle="bold"
-                                app:backgroundTint="@color/forest_sage_light"
-                                app:cornerRadius="12dp"
-                                app:layout_column="0"
-                                app:layout_row="0"
-                                app:layout_columnWeight="1"
-                                app:layout_gravity="fill_horizontal" />
-
-                            <com.google.android.material.button.MaterialButton
-                                android:id="@+id/btnQuickNapas"
-                                style="@style/Widget.Material3.Button.TonalButton"
-                                android:layout_width="0dp"
-                                android:layout_height="wrap_content"
-                                android:fontFamily="@font/font_jakarta_sans"
-                                android:insetTop="0dp"
-                                android:insetBottom="0dp"
-                                android:minWidth="0dp"
-                                android:minHeight="42dp"
-                                android:paddingHorizontal="4dp"
-                                android:paddingVertical="8dp"
-                                android:text="Napas 4-7-8"
-                                android:textColor="@color/terracotta_peach_dark"
-                                android:textSize="11sp"
-                                android:textStyle="bold"
-                                app:backgroundTint="@color/terracotta_peach_light"
-                                app:cornerRadius="12dp"
-                                app:layout_column="1"
-                                app:layout_row="0"
-                                app:layout_columnWeight="1"
-                                app:layout_gravity="fill_horizontal" />
-
-                            <com.google.android.material.button.MaterialButton
-                                android:id="@+id/btnQuickRefleksi"
-                                style="@style/Widget.Material3.Button.TonalButton"
-                                android:layout_width="0dp"
-                                android:layout_height="wrap_content"
-                                android:fontFamily="@font/font_jakarta_sans"
-                                android:insetTop="0dp"
-                                android:insetBottom="0dp"
-                                android:minWidth="0dp"
-                                android:minHeight="42dp"
-                                android:paddingHorizontal="4dp"
-                                android:paddingVertical="8dp"
-                                android:text="Refleksi"
-                                android:textColor="@color/forest_sage_dark"
-                                android:textSize="11sp"
-                                android:textStyle="bold"
-                                app:backgroundTint="@color/forest_sage_light"
-                                app:cornerRadius="12dp"
-                                app:layout_column="2"
-                                app:layout_row="0"
-                                app:layout_columnWeight="1"
-                                app:layout_gravity="fill_horizontal" />
-
-                            <!-- Baris 2 -->
-                            <com.google.android.material.button.MaterialButton
-                                android:id="@+id/btnQuickRelaksasi"
-                                style="@style/Widget.Material3.Button.TonalButton"
-                                android:layout_width="0dp"
-                                android:layout_height="wrap_content"
-                                android:fontFamily="@font/font_jakarta_sans"
-                                android:insetTop="0dp"
-                                android:insetBottom="0dp"
-                                android:minWidth="0dp"
-                                android:minHeight="42dp"
-                                android:paddingHorizontal="4dp"
-                                android:paddingVertical="8dp"
-                                android:text="Relaksasi"
-                                android:textColor="@color/terracotta_peach_dark"
-                                android:textSize="11sp"
-                                android:textStyle="bold"
-                                app:backgroundTint="@color/terracotta_peach_light"
-                                app:cornerRadius="12dp"
-                                app:layout_column="0"
-                                app:layout_row="1"
-                                app:layout_columnWeight="1"
-                                app:layout_gravity="fill_horizontal" />
-
-                            <com.google.android.material.button.MaterialButton
-                                android:id="@+id/btnQuickMusik"
-                                style="@style/Widget.Material3.Button.TonalButton"
-                                android:layout_width="0dp"
-                                android:layout_height="wrap_content"
-                                android:fontFamily="@font/font_jakarta_sans"
-                                android:insetTop="0dp"
-                                android:insetBottom="0dp"
-                                android:minWidth="0dp"
-                                android:minHeight="42dp"
-                                android:paddingHorizontal="4dp"
-                                android:paddingVertical="8dp"
-                                android:text="Audio Tenang"
-                                android:textColor="@color/forest_sage_dark"
-                                android:textSize="11sp"
-                                android:textStyle="bold"
-                                app:backgroundTint="@color/forest_sage_light"
-                                app:cornerRadius="12dp"
-                                app:layout_column="1"
-                                app:layout_row="1"
-                                app:layout_columnWeight="1"
-                                app:layout_gravity="fill_horizontal" />
-
-                            <com.google.android.material.button.MaterialButton
-                                android:id="@+id/btnQuickKonseling"
-                                style="@style/Widget.Material3.Button.TonalButton"
-                                android:layout_width="0dp"
-                                android:layout_height="wrap_content"
-                                android:fontFamily="@font/font_jakarta_sans"
-                                android:insetTop="0dp"
-                                android:insetBottom="0dp"
-                                android:minWidth="0dp"
-                                android:minHeight="42dp"
-                                android:paddingHorizontal="4dp"
-                                android:paddingVertical="8dp"
-                                android:text="Konseling"
-                                android:textColor="@color/terracotta_peach_dark"
-                                android:textSize="11sp"
-                                android:textStyle="bold"
-                                app:backgroundTint="@color/terracotta_peach_light"
-                                app:cornerRadius="12dp"
-                                app:layout_column="2"
-                                app:layout_row="1"
-                                app:layout_columnWeight="1"
-                                app:layout_gravity="fill_horizontal" />
-                        </androidx.gridlayout.widget.GridLayout>
-                    </androidx.constraintlayout.widget.ConstraintLayout>
-                </com.google.android.material.card.MaterialCardView>
-
                 <!-- CARD 3: CATATAN PAGI (ConstraintLayout) -->
                 <com.google.android.material.card.MaterialCardView
                     android:id="@+id/cardMorningNote"
@@ -1093,7 +880,7 @@
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toBottomOf="@+id/cardGridMenu"
+                    app:layout_constraintTop_toBottomOf="@+id/layoutBento"
                     app:strokeColor="@color/border_soft"
                     app:strokeWidth="1dp">
 
@@ -1239,7 +1026,7 @@
                         android:layout_width="22dp"
                         android:layout_height="22dp"
                         android:contentDescription="@string/nav_beranda"
-                        android:src="@drawable/ic_nav_beranda"
+                        android:src="@drawable/ic_leaf"
                         app:tint="@color/forest_sage" />
 
                     <TextView
